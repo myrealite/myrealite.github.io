@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://myrealite.github.io/sitemap.xml
