@@ -2,7 +2,7 @@
   "schema": 1,
   "app": "picviewer",
   "version": "1.0.2",
-  "download_url": "https://github.com/myrealite/myrealite.github.io/releases/download/windows-bilingual-2026.12.28-test/PicViewer_1.0.2_Update.exe",
+  "download_url": "https://github.com/myrealite/myrealite.github.io/releases/download/windows-bilingual-2026.12.28/PicViewer_1.0.2_Update.exe",
   "sha256": "2e5db6826684ee89e77377b1f00e828e5f764a5f2df633d2654c6b79b854530f",
   "size": 13611520
 }

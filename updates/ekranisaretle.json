@@ -2,7 +2,7 @@
   "schema": 1,
   "app": "ekranisaretle",
   "version": "2.6.3",
-  "download_url": "https://github.com/myrealite/myrealite.github.io/releases/download/windows-bilingual-2026.12.28-test/EkranIsaretle_2.6.3_Update.exe",
+  "download_url": "https://github.com/myrealite/myrealite.github.io/releases/download/windows-bilingual-2026.12.28/EkranIsaretle_2.6.3_Update.exe",
   "sha256": "6dc597aa1f649c7a3f357a46ef5686cdb2969de31936bc45a079939546e6f66d",
   "size": 8571904,
   "notes": "English and Turkish UI / İngilizce ve Türkçe arayüz; language preference is saved."
