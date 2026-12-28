@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "app": "minimalsaat",
-  "version": "11.3",
-  "download_url": "https://github.com/myrealite/myrealite.github.io/releases/download/windows-2026.12.28/MinimalSaat_V11.3_Update.exe",
-  "sha256": "dafda40fe0192572dc45592b0c4cac005223fc9b5bec09c8f266d99424fbd32a",
-  "size": 7845376,
-  "notes": "Uygulama içi güncelleme kontrolü."
+  "version": "11.4",
+  "download_url": "https://github.com/myrealite/myrealite.github.io/releases/download/windows-bilingual-2026.12.28-test/MinimalSaat_V11.4_Update.exe",
+  "sha256": "3d5db79425b76fc96478107f5ea0ba1e931f20ad16df5fff41c821374c62fb86",
+  "size": 7865856,
+  "notes": "English and Turkish UI / İngilizce ve Türkçe arayüz; language preference is saved."
 }

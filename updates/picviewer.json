@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "app": "picviewer",
-  "version": "1.0.1",
-  "download_url": "https://github.com/myrealite/myrealite.github.io/releases/download/picviewer-1.0.1-test/PicViewer_1.0.1_Update.exe",
-  "sha256": "7bfa023f467b417c9c0a6a452a91aa9d6d3d4e5fa55bf1d3747def935f0f4e0d",
-  "size": 13594112
+  "version": "1.0.2",
+  "download_url": "https://github.com/myrealite/myrealite.github.io/releases/download/windows-bilingual-2026.12.28-test/PicViewer_1.0.2_Update.exe",
+  "sha256": "2e5db6826684ee89e77377b1f00e828e5f764a5f2df633d2654c6b79b854530f",
+  "size": 13611520
 }
