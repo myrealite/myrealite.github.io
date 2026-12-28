@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "app": "ekranisaretle",
-  "version": "2.5.1",
-  "download_url": "https://github.com/myrealite/myrealite.github.io/releases/download/windows-2026.12.24/EkranIsaretle_2.5.1.exe",
-  "sha256": "b869d4f3524b8d00a70ba55fa833bd93031fbe8be09d92595c1de13a0ba688f6",
-  "size": 3355136,
-  "notes": "Mevcut onaylı yayın."
+  "version": "2.6.2",
+  "download_url": "https://github.com/myrealite/myrealite.github.io/releases/download/windows-2026.12.28/EkranIsaretle_2.6.2_Update.exe",
+  "sha256": "fd96d69c5b55d0c03904e036001ddff6d03380a2496fa21050dc7de5a1680574",
+  "size": 7183872,
+  "notes": "3D efektler ve uygulama içi güncelleme kontrolü."
 }
